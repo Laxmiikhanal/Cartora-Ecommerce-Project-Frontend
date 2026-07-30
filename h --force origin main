@@ -1,9 +1,0 @@
-[33m6c0f323[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Final styling and theme polish
-[33mfd55ce0[m Add order tracking and user profile pages
-[33me1dde52[m Add product browsing, cart, and checkout flow
-[33m3ccf72d[m Add admin dashboard: products, orders, users management
-[33maadf850[m Add shared UI components
-[33m8af8462[m Add login and register pages with form validation
-[33mbe2109d[m Add Zustand stores for auth and cart state
-[33m506c00d[m Add app entry point, routing, and API client setup
-[33meb4ac49[m Initial project setup: Vite + React + Tailwind scaffolding
